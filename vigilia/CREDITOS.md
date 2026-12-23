@@ -14,6 +14,8 @@ Vigilia del Farol se publica bajo GPL 3.0 (ver LICENSE), porque incluye obras de
 - Música (recomprimida, sin otros cambios): "Into The Dark Forest", "Vast Onslaught", "Mineral Deposits" y "Ruination" (Aeronic), "Travel By Night" (Oolnokk),
   "Desert At Night" (Federico Orfanó), "Winter Falls" (DaforLynx), "Oceania" (Eden), "Thrumming Waters" (Jeremiah Sweeney).
 - Sonidos GPL 3.0: Ellinia (tajos, flechas, voltereta, pasos en nieve y agua), Pfau (pasos en tierra), Flashbang (golpes), Eden (explosión), alfy (pasos en piedra, adlet, caimán, antílope), Hannibal (ogro, cabra),
+- Zesterer: quejido del personaje (humanmale_hurt1), con el tono cambiado según la voz elegida.
+- Personaje: cabezas, peinados, barbas, ojos, accesorios, sombreros y ropa de Veloren (GPL 3.0), separados, recoloreados y combinados por tools/personaje.py. Armas, muebles y plantas para próximas versiones: tools/adelanto.py.
   aylana (víbora), Tjin (seta), Robotnik (león, planta), Zesterer (ave, vaca).
 - Sonidos CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): DaforLynx (minotaur_smash, crickets). Recomprimidos.
 - No se usan las pistas de GeekyGami: su licencia pide no usarlas en otros juegos.
