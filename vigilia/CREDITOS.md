@@ -7,6 +7,8 @@ Vigilia del Farol se publica bajo GPL 3.0 (ver LICENSE), porque incluye obras de
   Modificadas: piezas unidas en una malla, escala, brillo y animación propias. Conversor: tools/criaturas.py
 - Decorado y árboles: tree/pine_green/1, tree/pine_green/5, tree/fruit/1, tree/fruit/3, tree/temperate_small/1, tree/temperate_small/4, tree/oak_stump/1, tree/oak_stump/5, tree/willow/1, tree/willow/3, tree/desert_palm/1, tree/desert_palm/4, tree/pine_green/2, tree/pine_green/7, rocks/rock-0, rocks/rock-1, rocks/rock-2, ferns/1, ferns/6, mushrooms/mushroom-0, mushrooms/mushroom-4, flowers/flower_blue_1, flowers/flower_blue_4, leafy_plant/1, leafy_plant/5, reed/reed-0, reed/reed-3, cacti/large_cactus, cacti/tall, cacti/barrel_cactus, cacti/cactus_round, dead_bush/1, dead_bush/3, savanna_bush/2, bone/bone-1, bone/bone-4, snow_bush/snow_bush-0, snow_bush/snow_bush-6, crystal/glow_ice_crystal_0, crystal/glow_ice_crystal_3, crystal/ice_crystal_4, cave/cave_lantern_flower-0, cave/cave_lantern_plant-1, cave/cave_flower-2, cave/grass_blue_long-1, cave/grass_blue_med-2, mineral/gem/amethyst_1, mineral/gem/sapphire_2, mineral/gem/emerald_3, mineral/deposit/coal_1, coral/plating_acropora-0, coral/pink_birdsnest_coral-1, coral/green_brain_coral-0, coral/plating_acropora-5, seashells/shell-0, grave/grave_1, grave/grave_4, misc/street_lamp, grass/grass_long_2, grass/grass_long_5, chests/chest, chests/chest_gold.
   Modificados: malla, escala y color de las hojas. Conversor: tools/decorado.py
+- Heroína: cabeza, pelo, ojos y ropa humanoide (human female, adventurer, mail steel, cloth moonweave, back short_0). Modificados: combinación,
+  colores, escala y animación propias. Conversor: tools/heroe.py
 - Armas: espadas longsword, hachas greataxe y mazos (bronce, acero, cobalto, oricalco), dagas basic, rusty y cult, arcos starter, saurok y velorite.
   Modificadas: origen en la empuñadura, escala e iconos de perfil generados desde el modelo.
 - Música (recomprimida, sin otros cambios): "Into The Dark Forest", "Vast Onslaught", "Mineral Deposits" y "Ruination" (Aeronic), "Travel By Night" (Oolnokk),
@@ -22,4 +24,4 @@ Este juego no es oficial ni está respaldado por el equipo de Veloren.
 Grenze Gotisch y Alegreya Sans (textos en fonts/).
 
 ## Propio
-Heroína y sus tres ropas, artefactos, Bufido, Vejiga roja, árboles, suelo, efectos, iconos, sonidos, música del menú y código.
+Farol, artefactos, Bufido, Vejiga roja, árboles, suelo, efectos, iconos, sonidos, música del menú y código.

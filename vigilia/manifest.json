@@ -1,3 +1,3 @@
-{"latest": "0.4", "app_min": "0.3",
+{"latest": "0.41", "app_min": "0.3",
  "app_url": {"android": "https://github.com/moportor6-art/McDungeon2-Survivor/raw/vigilia-cubos/builds/android/Vigilia-0.3.apk", "windows": "https://github.com/moportor6-art/McDungeon2-Survivor/raw/vigilia-cubos/builds/windows/0.3.zip"},
- "notes": "Peligros por zona, clima, 12 jefes menores y ataques propios de cada jefe", "layers": {"0.4": {"android": {"file": "capa-0.4-android.pck", "size": 495096, "md5": "7052831dfe7ce0c102931866b1d11556"},"windows": {"file": "capa-0.4-windows.pck", "size": 495096, "md5": "7052831dfe7ce0c102931866b1d11556"}}}}
+ "notes": "Heroína nueva con cuerpo, cara, pelo y ropas", "layers": {"0.41": {"android": {"file": "capa-0.41-android.pck", "size": 574020, "md5": "ac4002a45cc8e7548c366a078ac0bf62"},"windows": {"file": "capa-0.41-windows.pck", "size": 574020, "md5": "ac4002a45cc8e7548c366a078ac0bf62"}}}}
