@@ -1,3 +1,3 @@
-{"latest": "0.41", "app_min": "0.3",
+{"latest": "0.42", "app_min": "0.3",
  "app_url": {"android": "https://github.com/moportor6-art/McDungeon2-Survivor/raw/vigilia-cubos/builds/android/Vigilia-0.3.apk", "windows": "https://github.com/moportor6-art/McDungeon2-Survivor/raw/vigilia-cubos/builds/windows/0.3.zip"},
- "notes": "Heroína nueva con cuerpo, cara, pelo y ropas", "layers": {"0.41": {"android": {"file": "capa-0.41-android.pck", "size": 574020, "md5": "ac4002a45cc8e7548c366a078ac0bf62"},"windows": {"file": "capa-0.41-windows.pck", "size": 574020, "md5": "ac4002a45cc8e7548c366a078ac0bf62"}}}}
+ "notes": "Heroe con movimiento natural y arco en la mano solo al disparar. Ajustes por secciones, perfiles, FPS, editor de botones, modo zurdo y respaldo por codigo.", "layers": {"0.42": {"android": {"file": "capa-0.42-android.pck", "size": 1209024, "md5": "a349ed1c4ee99e6468d175fab08d37e7"},"windows": {"file": "capa-0.42-windows.pck", "size": 1209024, "md5": "a349ed1c4ee99e6468d175fab08d37e7"}}}}
