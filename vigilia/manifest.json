@@ -1,3 +1,3 @@
-{"latest": "0.42", "app_min": "0.3",
+{"latest": "0.43", "app_min": "0.3",
  "app_url": {"android": "https://github.com/moportor6-art/McDungeon2-Survivor/raw/vigilia-cubos/builds/android/Vigilia-0.3.apk", "windows": "https://github.com/moportor6-art/McDungeon2-Survivor/raw/vigilia-cubos/builds/windows/0.3.zip"},
- "notes": "Heroe con movimiento natural y arco en la mano solo al disparar. Ajustes por secciones, perfiles, FPS, editor de botones, modo zurdo y respaldo por codigo.", "layers": {"0.42": {"android": {"file": "capa-0.42-android.pck", "size": 1209024, "md5": "a349ed1c4ee99e6468d175fab08d37e7"},"windows": {"file": "capa-0.42-windows.pck", "size": 1209024, "md5": "a349ed1c4ee99e6468d175fab08d37e7"}}}}
+ "notes": "Criaturas con marcha natural: ya no patinan, avisan antes de golpear, caen al morir y no se enciman tanto. Heroe con gestos y postura propia para cada arma.", "layers": {"0.43": {"android": {"file": "capa-0.43-android.pck", "size": 2615784, "md5": "7e2d087cc80954c6953b25267c3fe58c"},"windows": {"file": "capa-0.43-windows.pck", "size": 2615784, "md5": "7e2d087cc80954c6953b25267c3fe58c"}}}}
